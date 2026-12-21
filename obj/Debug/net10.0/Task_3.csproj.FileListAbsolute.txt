@@ -1,0 +1,14 @@
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/bin/Debug/net10.0/Task_3
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/bin/Debug/net10.0/Task_3.deps.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/bin/Debug/net10.0/Task_3.runtimeconfig.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/bin/Debug/net10.0/Task_3.dll
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/bin/Debug/net10.0/Task_3.pdb
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.AssemblyInfoInputs.cache
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.AssemblyInfo.cs
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.csproj.CoreCompileInputs.cache
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.dll
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/refint/Task_3.dll
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.pdb
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.genruntimeconfig.cache
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/ref/Task_3.dll

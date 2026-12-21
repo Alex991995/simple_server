@@ -5,10 +5,15 @@ using System.Collections.Specialized;
 internal class Program
 {
 
-  private static readonly string host = "http://localhost:8001/";
+  // private static readonly string host = "http://localhost:8001/";
 
   private static void Main(string[] args)
   {
+
+    int port = int.Parse(
+    Environment.GetEnvironmentVariable("PORT") ?? "4444");
+    string host = $"http://0.0.0.0:{port}/";
+
     HttpListener server = new();
     server.Prefixes.Add(host);
     server.Start();

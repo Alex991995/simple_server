@@ -51,15 +51,17 @@ internal class Program
 
   private static BigInteger FindNOK(BigInteger x, BigInteger y)
   {
-    int gcd = 1;
-    for (int i = 1; i < BigInteger.Min(x, y); i++)
-    {
-      if (x % i == 0 && y % i == 0)
-      {
-        gcd = i;
-      }
-    }
-    return x * y / gcd;
+    // int gcd = 1;
+    // for (int i = 1; i < BigInteger.Min(x, y); i++)
+    // {
+    //   if (x % i == 0 && y % i == 0)
+    //   {
+    //     gcd = i;
+    //   }
+    // }
+    // return x * y / gcd;
+    BigInteger gcd = BigInteger.GreatestCommonDivisor(x, y);
+    return x / gcd * y;
   }
 
   private static bool IsNaturalNumber(BigInteger num)

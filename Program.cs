@@ -1,4 +1,6 @@
-﻿internal class Program
+﻿using System.Numerics;
+
+internal class Program
 {
 
   private static void Main(string[] args)
@@ -19,18 +21,19 @@
 
     app.MapGet("/app/sashe_1995_gmail_com", (string? x, string? y) =>
     {
-      int numX;
-      int numY;
+      BigInteger numX;
+      BigInteger numY;
       string result = "";
       try
       {
-        numX = int.Parse(x);
-        numY = int.Parse(y);
+        numX = BigInteger.Parse(x);
+        numY = BigInteger.Parse(y);
+
         if (!IsNaturalNumber(numX) || !IsNaturalNumber(numY))
         {
           throw new Exception();
         }
-        int sum = numX + numY;
+        BigInteger sum = numX + numY;
         result = FindNOK(numX, numY).ToString();
       }
       catch
@@ -46,10 +49,10 @@
 
   }
 
-  private static int FindNOK(int x, int y)
+  private static BigInteger FindNOK(BigInteger x, BigInteger y)
   {
     int gcd = 1;
-    for (int i = 1; i < Math.Min(x, y); i++)
+    for (int i = 1; i < BigInteger.Min(x, y); i++)
     {
       if (x % i == 0 && y % i == 0)
       {
@@ -59,7 +62,7 @@
     return x * y / gcd;
   }
 
-  private static bool IsNaturalNumber(int num)
+  private static bool IsNaturalNumber(BigInteger num)
   {
     try
     {

@@ -17,7 +17,7 @@
 
 
 
-    app.MapGet("/app", (string? x, string? y) =>
+    app.MapGet("/app/sashe_1995_gmail_com", (string? x, string? y) =>
     {
       int numX;
       int numY;

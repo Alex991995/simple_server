@@ -12,3 +12,16 @@
 /Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.pdb
 /Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.genruntimeconfig.cache
 /Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/ref/Task_3.dll
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/bin/Debug/net10.0/Task_3.staticwebassets.endpoints.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.MvcApplicationPartsAssemblyInfo.cache
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/Task_3.sourcelink.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/scopedcss/bundle/Task_3.styles.css
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/staticwebassets.build.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/staticwebassets.development.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/aleksandrkisel/Documents/C#Tasks/Task_3/obj/Debug/net10.0/swae.build.ex.cache
